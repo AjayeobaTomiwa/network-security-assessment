@@ -2,7 +2,7 @@
 
 A review of three small lab networks: a FortiGate firewall with a web server, a wireless network, and an IPsec VPN between two campuses. I documented each one, looked for the weak points, and wrote a plan to fix them.
 
-Final assignment for COMP-1284 (Networking for Information Security) at RRC Polytech, December 2026. Everything ran in VMware or Cisco Packet Tracer. No real network is described here, and passwords and keys are left out.
+A mini project for COMP-1284 (Networking for Information Security). Everything ran in VMware or Cisco Packet Tracer. No real network is described here, and passwords and keys are left out.
 
 ## The networks
 
